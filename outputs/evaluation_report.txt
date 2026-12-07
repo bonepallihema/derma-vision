@@ -1,0 +1,20 @@
+DermaVision AI — held-out test evaluation
+Metrics below are computed from the trained checkpoint and the held-out, lesion-grouped test split.
+
+              precision    recall  f1-score   support
+
+       akiec       0.41      0.42      0.42        33
+         bcc       0.58      0.66      0.62        50
+         bkl       0.61      0.69      0.65       107
+          df       0.33      0.27      0.30        11
+         mel       0.36      0.64      0.46       107
+          nv       0.94      0.78      0.85       659
+        vasc       0.48      0.86      0.62        14
+
+    accuracy                           0.73       981
+   macro avg       0.53      0.62      0.56       981
+weighted avg       0.79      0.73      0.75       981
+
+Confusion matrix: D:\prototype-skin disease\outputs\confusion_matrix.png
+Test examples: 981
+Checkpoint: D:\prototype-skin disease\models\skin_disease_model.pth

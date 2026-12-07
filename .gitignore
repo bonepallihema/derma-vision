@@ -1,0 +1,23 @@
+# Python bytecode and local virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# HAM10000 image data is local and is not included in the repository
+dataset/
+
+# Test, type-checker, and editor caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+
+# Training artifacts can be large; keep the small label map and reports
+models/*.pth
+models/*.pt
+models/*.ckpt
+
+# Local experiment logs
+*.log
